@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/assets/css/style.css?v=20261130131213">
+        <link rel="stylesheet" href="/assets/css/style.css?v=20261130133859">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -472,12 +472,12 @@ data-event-label="high"
         <div class="progress-status">
         
             <div class="progress-status-label">
-                Značajan napredak
+                Cilj ostvaren
             </div>
         
         
             <div class="progress-status-image">
-                <img src="/assets/img/progress/green-gauge.png" alt="Značajan napredak" />
+                <img src="/assets/img/progress/target-achieved-gauge.png" alt="Cilj ostvaren" />
             </div>
         
         </div>
@@ -664,7 +664,7 @@ data-event-label="Change to Table tab"
     <dl>
         
         <dt>Izvor:</dt>
-        <dd>EIGE (GSD)</dd>
+        <dd>ARS BiH, EIGE</dd>
         
 
         
@@ -737,7 +737,7 @@ data-event-label="Change to Table tab"
     <dl>
         
         <dt>Izvor:</dt>
-        <dd>EIGE (GSD)</dd>
+        <dd>ARS BiH, EIGE</dd>
         
 
         
@@ -1166,23 +1166,67 @@ data-event-label="Change to indicator.sources tab"
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Opis pokazatelja </th>
+        <td>
           
-      
-      
-      
-        
+            <p>global_indicators.5-50-definition_national</p>
+
           
-      
-      
-      
+        </td>
+        </tr>
         
+      
+  
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Izvor i metodologija podataka </th>
+        <td>
           
-      
-      
-      
+            <p>global_indicators.5-50-intention_national</p>
+
+          
+        </td>
+        </tr>
         
+      
+  
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Obuhvat i uporedivost </th>
+        <td>
           
+            <p>global_indicators.5-50-methodology_national</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Nacionalni kontekst i ciljevi </th>
+        <td>
+          
+            <p>global_indicators.5-50-long_term_objective_national</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
   </tbody>
 </table>
 
@@ -1501,7 +1545,7 @@ data-event-label="Change to indicator.sources tab"
         <th scope="row">Organizacija </th>
         <td>
           
-            <p>EIGE (GSD)</p>
+            <p>ARS BiH, EIGE</p>
 
           
         </td>
@@ -1527,8 +1571,27 @@ data-event-label="Change to indicator.sources tab"
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Link do izvora podataka </th>
+        <td>
           
+            
+            
+            
+            
+            
+              <a href="https://ec.europa.eu/eurostat/databrowser/view/sdg_05_50/default/table" target="_blank">
+                Link <span class="visuallyhidden">otvara se u novom prozoru</span>
+              </a>
+            
+
+          
+        </td>
+        </tr>
+        
+      
+  
       
       
       
@@ -1747,12 +1810,12 @@ data-event-label="Change to indicator.sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Pretraživanje';</script>
 
-<script src='/assets/js/sdg.js?v=20261130131213'></script>
+<script src='/assets/js/sdg.js?v=20261130133859'></script>
 
 
     
     
-    <script src="/assets/js/custom.js?v=20261130131213"></script><script>
+    <script src="/assets/js/custom.js?v=20261130133859"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
